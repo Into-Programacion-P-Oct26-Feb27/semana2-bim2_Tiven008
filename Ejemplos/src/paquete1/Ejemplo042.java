@@ -44,4 +44,7 @@ public class Ejemplo042 {
     }
 
 }
-// 
+/*
+para que salga el decimal cuando se usa en una suma 2 variables enteras se usa 
+el class como en el ejm "promedio =(double) suma / arreglo1.length;"
+*/
